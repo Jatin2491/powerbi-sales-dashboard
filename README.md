@@ -5,13 +5,16 @@ An interactive Power BI dashboard analysing sales, profit, products and customer
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](screenshots/executive-overview.png)
+![Executive Overview](<img width="623" height="346" alt="executive overview" src="https://github.com/user-attachments/assets/b196053f-5f6d-4e20-8bb8-df1888362b39" />
+)
 
 ### 2. Product Analysis
-![Product Analysis](screenshots/product-analysis.png)
+![Product Analysis](<img width="623" height="343" alt="product analysis" src="https://github.com/user-attachments/assets/7fc43b0f-8915-4e87-8485-e21a52748c5e" />
+)
 
 ### 3. Customer & Geography
-![Customer & Geography](screenshots/customer-geography.png)
+![Customer & Geography](<img width="626" height="341" alt="customer   geography" src="https://github.com/user-attachments/assets/c1b07747-a89f-4ef6-8fe2-0cc19be9cb3a" />
+)
 
 ---
 
