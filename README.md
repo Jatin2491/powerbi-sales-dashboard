@@ -1,22 +1,17 @@
-# Sales Performance Dashboard — Power BI
+# Sales Performance Dashboard (Power BI)
 
----
-
-## Project Overview
-An interactive 3-page Sales Performance Dashboard built using Power BI Desktop, analyzing sales data from the Sample Superstore dataset (9,994 rows). The dashboard provides insights into sales trends, product performance, customer behavior, and geographical distribution of sales across the US.
-
----
+An interactive Power BI dashboard analysing sales, profit, products and customers on the Superstore dataset.
 
 ## Dashboard Preview
 
-### Page 1 — Executive Overview
-![Executive Overview](page1.png)
+### 1. Executive Overview
+![Executive Overview](screenshots/executive-overview.png)
 
-### Page 2 — Product Analysis
-![Product Analysis](page2.png)
+### 2. Product Analysis
+![Product Analysis](screenshots/product-analysis.png)
 
-### Page 3 — Customer & Geography
-![Customer & Geography](page3.png)
+### 3. Customer & Geography
+![Customer & Geography](screenshots/customer-geography.png)
 
 ---
 
